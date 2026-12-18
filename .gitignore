@@ -1,0 +1,44 @@
+# Scan outputs and reports
+secrets_hunt_*/
+scan_results/
+*_scan*/
+*_results/
+MASTER_REPORT.md
+SUMMARY_REPORT.md
+
+# APK files, splits, and target directories
+*.apk
+*.apkm
+*.xapk
+*.aab
+*.dex
+targets/
+base_apks/
+apks/
+full/
+
+# Decompiled and extracted artifacts
+jadx_output/
+native_extracted/
+*_results.json
+*_results.txt
+*_raw.txt
+*_filtered.txt
+*_log.txt
+native_urls.txt
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
